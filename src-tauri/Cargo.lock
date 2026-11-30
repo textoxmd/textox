@@ -5544,7 +5544,7 @@ dependencies = [
 name = "texto"
 version = "2.4.2"
 dependencies = [
- "base64 0.22.1",
+ "base64 0.23.1",
  "block2 0.6.2",
  "chrono",
  "ctrlc",
