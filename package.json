@@ -8,7 +8,7 @@
     "plugin-samples/*",
     "packages/*"
   ],
-  "version": "2.4.3",
+  "version": "2.4.4",
   "type": "module",
   "scripts": {
     "dev": "bun run scripts/check/vite-cache.mjs && bun run i18n:build && vite",
