@@ -1,6 +1,6 @@
 # Changelog
 
-## [2.4.3]
+## [2.4.4]
 
 - chore(依赖): 合并 Dependabot 升级——React 19 / react-dom 19、react-i18next 18、js-yaml 5、i18next 27 与一批 JS 小版本更新；适配 React 19 移除的旧 API 与 ref 类型
 - chore(依赖): Rust 依赖升级（Tauri 2.13 / wry 0.58、tauri-plugin-dialog 2.9 / fs 2.8、rand 0.10、dirs 7、base64 0.23、cookie 0.18），同步 Tauri 插件 JS/Rust 版本
