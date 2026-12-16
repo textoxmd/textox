@@ -5,7 +5,7 @@
   "type": "module",
   "dependencies": {
     "@textox/plugin-sdk": "file:../../vendor/plugin-sdk",
-    "react": "^18.3.1"
+    "react": "^19.3.1"
   },
   "devDependencies": {
     "@textox/plugin-build": "^0.1.1"

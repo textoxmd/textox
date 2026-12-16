@@ -8,7 +8,7 @@ export interface EditorPanesProps {
   ir: ReactNode;
   sv: ReactNode;
   irHeader?: ReactNode;
-  containerRef?: RefObject<HTMLDivElement>;
+  containerRef?: RefObject<HTMLDivElement | null>;
   className?: string;
   /** 叠在编辑器上的浮动元素（如 Agent 正在输入的提示），不影响编辑器布局 */
   overlay?: ReactNode;

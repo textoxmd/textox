@@ -23,7 +23,7 @@ const EMPTY_ACTIVE: ToolbarActiveState = {
 
 function makeCtx(overrides: Partial<ToolbarContext> = {}): ToolbarContext {
   return {
-    editorRef: { current: null } as ToolbarContext['editorRef'],
+    editorRef: { current: null },
     getView: () => null,
     active: EMPTY_ACTIVE,
     isSingleFileMode: false,

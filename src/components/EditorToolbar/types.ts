@@ -27,7 +27,7 @@ export interface ToolbarEntry {
 }
 
 export interface ToolbarContext {
-  editorRef: RefObject<TextoEditorRef>;
+  editorRef: RefObject<TextoEditorRef | null>;
   /** 调用时取最新 view，避免闭包拿到旧引用 */
   getView(): EditorView | null;
   active: ToolbarActiveState;

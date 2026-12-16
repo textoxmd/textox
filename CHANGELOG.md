@@ -1,7 +1,9 @@
 # Changelog
 
-## [Unreleased]
+## [2.4.3]
 
+- chore(依赖): 合并 Dependabot 升级——React 19 / react-dom 19、react-i18next 18、js-yaml 5、i18next 27 与一批 JS 小版本更新；适配 React 19 移除的旧 API 与 ref 类型
+- chore(依赖): Rust 依赖升级（Tauri 2.13 / wry 0.58、tauri-plugin-dialog 2.9 / fs 2.8、rand 0.10、dirs 7、base64 0.23、cookie 0.18），同步 Tauri 插件 JS/Rust 版本
 - ci: `check:version` 增加 Tauri 插件版本校验——`@tauri-apps/plugin-*` 与 `Cargo.lock` 中同名 crate 的 major.minor 必须一致，避免 Dependabot 只升 JS 侧导致 `tauri build` 直接失败
 - chore(依赖): rust minor/patch（22 个 crate）、js minor/patch（48 个包，含 `lucide-react` 1.77、`mermaid` 12）、`i18next` 25 → 27；适配 lucide 图标节点结构（`__iconData.node`）与 i18next 27 的 `t()` 签名
 - fix(安全): 插件包解压依赖 `zip` 2.6.1 → 9.8.2，修复 Zip Cloaking（任意文件覆盖 / RCE）等 3 个公告；`by_index` 条目名改为可失败读取

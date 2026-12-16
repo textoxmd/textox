@@ -40,7 +40,7 @@ body:
     attributes:
       label: Textox 版本
       description: 设置 → 关于，或下载页上的版本号。
-      placeholder: "2.4.2"
+      placeholder: "2.4.3"
     validations:
       required: true
 

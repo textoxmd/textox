@@ -10,18 +10,18 @@
     }
   },
   "dependencies": {
-    "@animateicons/react": "^0.13.0",
+    "@animateicons/react": "^0.13.1",
     "@texto/app-api": "workspace:*",
     "@texto/markdown-editor-api": "workspace:*",
     "@texto/markdown-editor-runtime": "workspace:*",
     "@texto/plugin-sdk": "workspace:*",
     "@types/js-yaml": "^4.0.9",
     "@types/markdown-it": "^14.1.2",
-    "js-yaml": "^4.1.1",
+    "js-yaml": "^5.5.0",
     "prosemirror-model": "^1.25.4",
     "prosemirror-state": "^1.4.4",
     "prosemirror-view": "^1.41.6",
-    "react": "^18.3.1",
-    "react-dom": "^18.3.1"
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   }
 }

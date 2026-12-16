@@ -48,7 +48,7 @@ export function ShortcutSettings({ onConfigChange }: ShortcutSettingsProps) {
   const [config, setConfig] = useState<ShortcutsConfig>(loadShortcutsConfig());
   const [conflicts, setConflicts] = useState<Map<string, ShortcutConflict[]>>(new Map());
   const [copiedSlashKey, setCopiedSlashKey] = useState<string | null>(null);
-  const copyTimeoutRef = useRef<ReturnType<typeof setTimeout>>();
+  const copyTimeoutRef = useRef<ReturnType<typeof setTimeout> | undefined>(undefined);
   const [recordingActionId, setRecordingActionId] = useState<string | null>(null);
 
   // 加载配置时检测冲突

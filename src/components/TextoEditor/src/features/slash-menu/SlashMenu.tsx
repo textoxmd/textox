@@ -202,7 +202,7 @@ export function SlashMenu({
   const [selectedIndex, setSelectedIndex] = useState(0);
   const selectedIndexRef = useRef(selectedIndex);
   const isKeyboardNavigating = useRef(false);
-  const keyboardTimeoutRef = useRef<ReturnType<typeof setTimeout>>();
+  const keyboardTimeoutRef = useRef<ReturnType<typeof setTimeout> | undefined>(undefined);
   const menuRef = useRef<HTMLDivElement>(null);
   const filterText = getFilterText(view, triggerPos);
 
