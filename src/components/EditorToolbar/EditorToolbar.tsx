@@ -31,7 +31,7 @@ import {
 import type { ToolbarContext, ToolbarEntry } from './types';
 
 interface EditorToolbarProps {
-  editorRef: React.RefObject<TextoEditorRef>;
+  editorRef: React.RefObject<TextoEditorRef | null>;
   /** 功能开关：工具栏是否被用户开启（showEditorToolbar）。仅此项变化播放展开/收起动画。 */
   visible: boolean;
   /** 上下文是否允许工具栏出现（IR 模式、有文档、非插件编辑器）。此项变化直接瞬时显隐。 */

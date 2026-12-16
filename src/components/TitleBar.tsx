@@ -184,7 +184,7 @@ function TitleBarBase({
   }, []);
 
   const [titlebarHovered, setTitlebarHovered] = useState(false);
-  const sidebarBtnTimerRef = useRef<ReturnType<typeof setTimeout>>();
+  const sidebarBtnTimerRef = useRef<ReturnType<typeof setTimeout> | undefined>(undefined);
 
   const handleSidebarBtnEnter = useCallback(() => {
     if (sidebarBtnTimerRef.current) clearTimeout(sidebarBtnTimerRef.current);

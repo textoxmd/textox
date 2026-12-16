@@ -1,13 +1,18 @@
 // `react-dom` 是 CJS 模块，需显式列出具名导出（见 shared/react.ts 的说明）。
 export {
+  browser,
   createPortal,
-  findDOMNode,
   flushSync,
-  hydrate,
-  render,
-  unmountComponentAtNode,
+  preconnect,
+  prefetchDNS,
+  preinit,
+  preinitModule,
+  preload,
+  preloadModule,
+  requestFormReset,
   unstable_batchedUpdates,
-  unstable_renderSubtreeIntoContainer,
+  useFormState,
+  useFormStatus,
   version,
 } from 'react-dom';
 // 刻意选择：`createRoot`/`hydrateRoot` 取自 `react-dom/client`，与宿主 `src/main.tsx`
